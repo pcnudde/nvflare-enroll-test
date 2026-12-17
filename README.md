@@ -12,7 +12,6 @@ Ask the organizer to add you if it is missing.
 python -m pip install nvflare
 ```
 
-If the organizer shared an NVFlare wheel, install that file instead.
 Install the [GitHub CLI](https://cli.github.com/) and sign in:
 
 ```bash
